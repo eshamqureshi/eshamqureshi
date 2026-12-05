@@ -59,7 +59,7 @@ Focused on **explainable AI**, efficient architectures, multi-scale feature fusi
 - **Hybrid CNN** for Advanced Image-Based Diagnosis (IJORAS) → [DOI](https://doi.org/10.33093/ijoras.2025.7.2.9)  
 - **Hierarchical Feature Fusion with Inception V3** for Efficient Multi-Class Classification (Informatica) → [DOI](https://doi.org/10.31449/inf.v49i27.8208)  
 - **MSCNN**: Lightweight Hybrid CNN for Domain-Specific Tasks (ACM DATA’25) → [DOI](https://doi.org/10.1007/978-3-032-22567-2_53)  
-- +1 more in press, 1 under review, 1 in progress (total 8+), full list on [**Google Scholar**](https://scholar.google.com/citations?user=8AY0VloAAAAJ) / [**ResearchGate**](https://www.researchgate.net/profile/Muhammad-Esham-Qureshi)
+- full list on [**Google Scholar**](https://scholar.google.com/citations?user=8AY0VloAAAAJ) / [**ResearchGate**](https://www.researchgate.net/profile/Muhammad-Esham-Qureshi)
 
 ---
 
