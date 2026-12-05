@@ -2,7 +2,7 @@
 
 📍 Islamabad, Pakistan  
 🔭 Open to **AI/ML Engineer roles**, **Computer Vision positions**, **research collaborations**, **freelance contracts**, **remote opportunities**, and **MS/PhD programs** <br/>
-🚀 Gold Medalist (CGPA 4.0/4.0) • 1st Place Final Year Project 2025 • 8+ peer-reviewed publications (5+ published, 3+ in review/in progress) 
+🚀 Gold Medalist (CGPA 4.0/4.0) • 1st Place Final Year Project 2025 • 5+ Research publications 
 
 ---
 
@@ -66,7 +66,6 @@ Focused on **explainable AI**, efficient architectures, multi-scale feature fusi
 ## 💼 Experience Snapshot
 - **AI/ML Engineer** @ Neuronix Technologies *(March 2026 – Present)* Architecting high-throughput, microservices-based real-time AI inference pipelines. Integrating Apache Kafka streaming, Redis caching, and CUDA hardware acceleration for industrial intelligence applications, while developing internal RAG workflows for system log diagnostics. Engineering modular products across 10+ diverse industrial domains spanning safety compliance, productivity tracking, and inventory management monitoring.
 - **Research Assistant** @ NeuralBioScan Lab, Riphah International University *(Sept 2024 – Jan 2026)* Designed & trained computer vision models using transfer learning & custom fusion architectures; full lifecycle from data preparation to publication.  
-- **Data Science Intern** @ Code Alpha *(Aug–Sep 2024)* Built predictive models (regression, LSTM), performed EDA, feature engineering, and performance evaluation.  
 - **Teaching Assistant** @ Riphah International University *(Sept 2023 – June 2024)* Led labs in Data Structures & C++; mentored students on algorithms, problem-solving, and debugging.
 
 ---
